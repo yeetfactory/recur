@@ -111,7 +111,7 @@ export default function ManageListsPage() {
             className="h-10 w-10 items-center justify-center rounded-full bg-muted">
             <Icon as={ArrowLeftIcon} className="size-5 text-foreground" />
           </Pressable>
-          <Text className="font-recoleta-semibold text-xl text-foreground">Manage Lists</Text>
+          <Text className="font-aleo-semibold text-xl text-foreground">Manage Lists</Text>
         </View>
 
         <View className="px-4 pb-2">
@@ -230,7 +230,7 @@ export default function ManageListsPage() {
       <AlertDialog open={!!listToDelete} onOpenChange={(open) => !open && setListToDelete(null)}>
         <AlertDialogContent className="border border-brand-brown/20">
           <AlertDialogHeader>
-            <AlertDialogTitle className="font-recoleta-medium text-foreground">
+            <AlertDialogTitle className="font-aleo-medium text-foreground">
               Delete List?
             </AlertDialogTitle>
             <AlertDialogDescription>
@@ -256,7 +256,7 @@ export default function ManageListsPage() {
       <AlertDialog open={!!errorMessage} onOpenChange={(open) => !open && setErrorMessage(null)}>
         <AlertDialogContent className="border border-brand-brown/20">
           <AlertDialogHeader>
-            <AlertDialogTitle className="font-recoleta-medium text-foreground">
+            <AlertDialogTitle className="font-aleo-medium text-foreground">
               Error
             </AlertDialogTitle>
             <AlertDialogDescription>{errorMessage}</AlertDialogDescription>

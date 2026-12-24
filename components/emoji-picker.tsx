@@ -38,7 +38,7 @@ export const EmojiPicker = ({ visible, onClose, onSelect, currentEmoji }: EmojiP
           onPress={(e) => e.stopPropagation()}>
           {/* Header */}
           <View className="mb-4 flex-row items-center justify-between">
-            <Text className="font-recoleta-medium text-lg text-foreground">Choose an Icon</Text>
+            <Text className="font-aleo-medium text-lg text-foreground">Choose an Icon</Text>
             <Button testID="emoji-picker-done" variant="ghost" size="sm" onPress={onClose}>
               <Text>Done</Text>
             </Button>

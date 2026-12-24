@@ -162,7 +162,7 @@ export default function Screen() {
         onOpenChange={(open) => !open && setSubscriptionToDelete(null)}>
         <AlertDialogContent className="border border-brand-brown/20">
           <AlertDialogHeader>
-            <AlertDialogTitle className="font-recoleta-medium text-foreground">
+            <AlertDialogTitle className="font-aleo-medium text-foreground">
               Remove Subscription?
             </AlertDialogTitle>
             <AlertDialogDescription>
@@ -201,7 +201,7 @@ export default function Screen() {
             <View className="mt-[50px] flex-row items-center justify-between p-4 px-6">
               <View>
                 <Text className="text-base text-muted-foreground">{greeting},</Text>
-                <Text className="font-recoleta-semibold text-3xl text-foreground">
+                <Text className="font-aleo-semibold text-3xl text-foreground">
                   {userName || 'there'} 👋
                 </Text>
               </View>

@@ -44,9 +44,9 @@ export default function RootLayout() {
   const { colorScheme } = useColorScheme();
   const [state, dispatch] = useReducer(layoutReducer, initialLayoutState);
   const [loaded, error] = useFonts({
-    'Recoleta-Regular': require('../assets/fonts/recoleta-regular.otf'),
-    'Recoleta-Medium': require('../assets/fonts/recoleta-medium.otf'),
-    'Recoleta-SemiBold': require('../assets/fonts/recoleta-semibold.otf'),
+    'Aleo-Regular': require('../assets/fonts/aleo-regular.ttf'),
+    'Aleo-Medium': require('../assets/fonts/aleo-medium.ttf'),
+    'Aleo-SemiBold': require('../assets/fonts/aleo-semibold.ttf'),
   });
 
   // Re-throw font loading errors so ErrorBoundary can catch them

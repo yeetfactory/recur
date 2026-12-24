@@ -55,7 +55,7 @@ function StatCard({
       }`}>
       <View className="flex-row items-baseline">
         <Text
-          className={`font-recoleta-semibold text-3xl ${
+          className={`font-aleo-semibold text-3xl ${
             highlight ? 'text-primary' : 'text-foreground'
           }`}>
           {value}
@@ -77,7 +77,7 @@ export default function OnboardingWelcome() {
         {/* Hero Section */}
         <View>
           <Animated.View entering={FadeInDown.delay(100).springify()}>
-            <Text className="font-recoleta-semibold text-4xl text-foreground">Recur.</Text>
+            <Text className="font-aleo-semibold text-4xl text-foreground">Recur.</Text>
           </Animated.View>
 
           <Animated.View entering={FadeInDown.delay(200).springify()}>
