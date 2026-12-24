@@ -8,10 +8,10 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        recoleta: ['Recoleta-Regular'],
-        'recoleta-medium': ['Recoleta-Medium'],
-        'recoleta-semibold': ['Recoleta-SemiBold'],
-        sans: ['Recoleta-Regular'],
+        aleo: ['Aleo-Regular'],
+        'aleo-medium': ['Aleo-Medium'],
+        'aleo-semibold': ['Aleo-SemiBold'],
+        sans: ['Aleo-Regular'],
       },
       colors: {
         border: 'hsl(var(--border))',

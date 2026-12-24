@@ -5,16 +5,16 @@ A local-first subscription tracker built with React Native and Expo. Track recur
 ## 📸 Screenshots
 ### Dark Mode:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/38102fca-9bb6-4aa4-8b66-c261682901cc" width="30%" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/130a511f-52ed-42f5-8ea8-55c3fc487d0b" width="30%" />
+  <img src="docs/screenshots/home-dark.png" width="30%" alt="Recur's home screen: the monthly total and a list of subscriptions" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/settings-dark.png" width="30%" alt="Recur's settings: theme, lists, privacy and version" />
 </p>
 
 ### Light Mode:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e2808675-eaef-4780-bc14-c9b96d23e0f1" width="30%" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/2adc6b95-52ba-44a5-b7ad-71958e226415" width="30%" />
+  <img src="docs/screenshots/home-light.png" width="30%" alt="Recur's home screen: the monthly total and a list of subscriptions" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/settings-light.png" width="30%" alt="Recur's settings: theme, lists, privacy and version" />
 </p>
 
 ## ✨ Features
@@ -48,7 +48,7 @@ A local-first subscription tracker built with React Native and Expo. Track recur
 ### 🎨 **Beautiful Design**
 
 - Light and dark mode support
-- Custom Recoleta typography
+- Custom Aleo typography
 - Smooth animations powered by React Native Reanimated
 - Edge-to-edge design on supported devices
 
@@ -250,6 +250,28 @@ Theme switching is available in Settings and persists across sessions.
 
 ---
 
+## 🔑 Signed release APK
+
+Create `keystore.properties` in the project root. It's ignored by Git, and must never be committed.
+
+```properties
+storeFile=/path/to/recur-release.jks
+storePassword=...
+keyAlias=recur
+keyPassword=...
+```
+
+Raise `version` and `android.versionCode` in `app.json`, then run:
+
+```bash
+bunx expo prebuild -p android
+cd android && ./gradlew :app:assembleRelease
+```
+
+Without `keystore.properties` the release APK is left unsigned. Every update must be signed with the same key, or Android refuses to install it.
+
+---
+
 ## 🚢 Deployment
 
 Deploy with [Expo Application Services (EAS)](https://expo.dev/eas):
@@ -268,7 +290,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-This project is licensed under the [GNU General Public License v3.0](LICENSE).
+Copyright (C) 2026 yeetfactory.
+
+Recur is open source, under the [GNU General Public License v3.0](LICENSE). You can use, change and share it. If you share a changed version, share its source code under the same license.
+
+The [Aleo](https://github.com/AlessioLaiso/aleo) typeface is used under the SIL Open Font License, included in `third_party/`. The license doesn't cover the Recur name or logo.
 
 ---
 

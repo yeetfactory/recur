@@ -2,7 +2,7 @@
   "expo": {
     "name": "Recur",
     "slug": "recur",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "recur",
@@ -13,9 +13,7 @@
       "resizeMode": "contain",
       "backgroundColor": "#59291A"
     },
-    "assetBundlePatterns": [
-      "**/*"
-    ],
+    "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.yeetfactory.recur"
@@ -26,17 +24,15 @@
         "foregroundImage": "./assets/images/Icon-Transparent-fg.png",
         "backgroundImage": "./assets/images/Icon-Background.png"
       },
-      "package": "com.yeetfactory.recur"
+      "package": "com.yeetfactory.recur",
+      "versionCode": 2
     },
     "web": {
       "bundler": "metro",
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": [
-      "expo-router",
-      "expo-font"
-    ],
+    "plugins": ["expo-router", "expo-font", "./plugins/with-release-signing"],
     "experiments": {
       "typedRoutes": true
     }

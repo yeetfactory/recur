@@ -167,7 +167,7 @@ export const Chart = ({ total, viewMode = 'monthly', userName }: ChartProps) => 
           <View className="flex-row items-start justify-between">
             <EMVChip />
             <Text
-              className={`font-recoleta-semibold text-xl tracking-[0.25em] ${brandColor}`}
+              className={`font-aleo-semibold text-xl tracking-[0.25em] ${brandColor}`}
               style={{ opacity: 0.95 }}>
               RECUR
             </Text>
@@ -176,12 +176,12 @@ export const Chart = ({ total, viewMode = 'monthly', userName }: ChartProps) => 
           {/* Middle Row: Amount */}
           <View className="mt-2 items-center text-center">
             <Text
-              className={`mb-1.5 font-recoleta text-[10px] uppercase tracking-[0.3em] ${labelColor}`}>
+              className={`mb-1.5 font-aleo text-[10px] uppercase tracking-[0.3em] ${labelColor}`}>
               Total Spending
             </Text>
             <View className="flex-row items-baseline justify-center">
               <Text
-                className={`font-recoleta-semibold text-5xl tracking-tight ${textColor}`}
+                className={`font-aleo-semibold text-5xl tracking-tight ${textColor}`}
                 style={{
                   textShadowColor: isDark ? 'rgba(239, 172, 57, 0.25)' : 'transparent',
                   textShadowOffset: { width: 0, height: 2 },
@@ -189,7 +189,7 @@ export const Chart = ({ total, viewMode = 'monthly', userName }: ChartProps) => 
                 }}>
                 {total}
               </Text>
-              <Text className={`ml-2 font-recoleta-medium text-xl ${secondaryTextColor}`}>
+              <Text className={`ml-2 font-aleo-medium text-xl ${secondaryTextColor}`}>
                 {displayFrequency}
               </Text>
             </View>
@@ -199,11 +199,11 @@ export const Chart = ({ total, viewMode = 'monthly', userName }: ChartProps) => 
           <View className="mt-4 flex-row items-end justify-between">
             <View>
               <Text
-                className={`mb-1.5 font-recoleta text-[9px] uppercase tracking-[0.3em] ${labelColor}`}>
+                className={`mb-1.5 font-aleo text-[9px] uppercase tracking-[0.3em] ${labelColor}`}>
                 Card Holder
               </Text>
               <Text
-                className={`font-recoleta-medium text-sm uppercase tracking-[0.15em] ${brandColor}`}>
+                className={`font-aleo-medium text-sm uppercase tracking-[0.15em] ${brandColor}`}>
                 {userName || 'VALUED MEMBER'}
               </Text>
             </View>

@@ -27,7 +27,7 @@ export function PolicyScreen({ type, showHeader = true }: PolicyScreenProps) {
             className="h-10 w-10 items-center justify-center rounded-full bg-muted">
             <Icon as={ArrowLeftIcon} className="size-5 text-foreground" />
           </Pressable>
-          <Text className="font-recoleta-semibold text-xl text-foreground">{content.title}</Text>
+          <Text className="font-aleo-semibold text-xl text-foreground">{content.title}</Text>
         </View>
       )}
 

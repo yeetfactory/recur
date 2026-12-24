@@ -139,7 +139,7 @@ export function AddSubscriptionDialog({ onSubscriptionCreated }: AddSubscription
           keyboardShouldPersistTaps="handled">
           {/* Name and Icon Section */}
           <View className="gap-3">
-            <Text className="font-recoleta-medium text-sm text-foreground">Service Name</Text>
+            <Text className="font-aleo-medium text-sm text-foreground">Service Name</Text>
             <View className="flex-row items-center gap-4 rounded-xl border border-border bg-card/50 p-3">
               <SubscriptionAvatar
                 testID="add-subscription-avatar"
@@ -170,7 +170,7 @@ export function AddSubscriptionDialog({ onSubscriptionCreated }: AddSubscription
             {/* List Selection */}
             {lists.length > 0 && (
               <View className="gap-2">
-                <Text className="font-recoleta-medium text-sm text-foreground">List</Text>
+                <Text className="font-aleo-medium text-sm text-foreground">List</Text>
 
                 <Dialog open={isListDialogOpen} onOpenChange={setIsListDialogOpen}>
                   <DialogTrigger asChild>
@@ -236,7 +236,7 @@ export function AddSubscriptionDialog({ onSubscriptionCreated }: AddSubscription
 
             {/* Frequency Selection */}
             <View className="gap-2">
-              <Text className="font-recoleta-medium text-sm text-foreground">Frequency</Text>
+              <Text className="font-aleo-medium text-sm text-foreground">Frequency</Text>
               <View className="flex-row gap-2">
                 {SUBSCRIPTION_FREQUENCIES.map((freq) => (
                   <Button
@@ -253,9 +253,9 @@ export function AddSubscriptionDialog({ onSubscriptionCreated }: AddSubscription
 
             {/* Amount Input */}
             <View className="gap-2">
-              <Text className="font-recoleta-medium text-sm text-foreground">Amount</Text>
+              <Text className="font-aleo-medium text-sm text-foreground">Amount</Text>
               <View className="relative justify-center">
-                <Text className="absolute left-3 z-10 font-recoleta-medium text-foreground">
+                <Text className="absolute left-3 z-10 font-aleo-medium text-foreground">
                   {currencySymbol}
                 </Text>
                 <Input
@@ -278,7 +278,7 @@ export function AddSubscriptionDialog({ onSubscriptionCreated }: AddSubscription
 
             {/* Date Input */}
             <View className="gap-2">
-              <Text className="font-recoleta-medium text-sm text-foreground">Start Date</Text>
+              <Text className="font-aleo-medium text-sm text-foreground">Start Date</Text>
 
               {Platform.OS === 'ios' ? (
                 <View className="h-10 flex-row items-center justify-start">

@@ -37,12 +37,12 @@ function ProfileCard() {
       <View className="flex-row items-center gap-4">
         {/* Avatar */}
         <View className="h-16 w-16 items-center justify-center rounded-full bg-primary">
-          <Text className="font-recoleta-semibold text-2xl text-primary-foreground">{initial}</Text>
+          <Text className="font-aleo-semibold text-2xl text-primary-foreground">{initial}</Text>
         </View>
 
         {/* Info */}
         <View className="flex-1">
-          <Text className="font-recoleta-semibold text-xl text-foreground">
+          <Text className="font-aleo-semibold text-xl text-foreground">
             {userName || 'User'}
           </Text>
           {currencyData && (

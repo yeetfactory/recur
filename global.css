@@ -69,17 +69,17 @@
 
 @layer utilities {
   .font-medium {
-    font-family: 'Recoleta-Medium';
+    font-family: 'Aleo-Medium';
     font-weight: normal;
   }
 
   .font-semibold {
-    font-family: 'Recoleta-SemiBold';
+    font-family: 'Aleo-SemiBold';
     font-weight: normal;
   }
 
   .font-bold {
-    font-family: 'Recoleta-SemiBold';
+    font-family: 'Aleo-SemiBold';
     font-weight: normal;
   }
 }
